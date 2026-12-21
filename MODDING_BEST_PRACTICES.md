@@ -45,7 +45,7 @@ This is the **workspace root** canonical guide. Project-specific docs stay for d
 | Dedicated log version | `Version: V 3.5.0 (b16) Compatibility Version: V 3.5.0` | Measured (headless dedicated boot, 2026-12-21) |
 | Unity | `2022.3.62f2` | Measured (`UnityPlayer.so` strings) + ARCHITECTURE |
 | Runtime | Mono / MonoBleedingEdge | Measured (log: Mono path + Manager ReloadAssembly) |
-| Stock Harmony | `Mods/0_TFP_Harmony`, `Name=TFP_Harmony`, **Version 1.1.0.4**, `SkipWithAntiCheat=true` | Measured |
+| Stock Harmony | `Mods/0_TFP_Harmony`, `Name=TFP_Harmony`, **Version 1.1.1.1** on the V3.5.0 b16 dedicated install (1.1.0.4 on the V3.4.0 b10 client), `SkipWithAntiCheat=true` | Measured (`ModInfo.xml`, 2026-12-21) |
 | Localization vanilla file | `Data/Config/Localization.csv` (not `.txt`) | Measured |
 | XUi folders | `XUi_Common`, `XUi_Menu`, `XUi_InGame` each with `styles.xml`, `templates.xml`, … | Measured |
 | Vertical markers in assembly | `Height255`, `ChunkBlockYDim`, `ChunkBlockYDimM1`, … | Measured (`strings` on dedicated `Assembly-CSharp`) |
